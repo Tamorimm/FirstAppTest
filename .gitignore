@@ -1,0 +1,47 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# Données et artefacts
+data/raw/
+data/processed/
+*.parquet
+*.csv
+!tests/fixtures/*.csv
+*.log
+
+# Éditeurs et OS
+.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
